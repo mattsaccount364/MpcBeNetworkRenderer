@@ -1,0 +1,9 @@
+{
+  "truehd": {"file": "helicopter.m2ts", "sha256": "9c6f16baf3e6b604c79b99f0e6d025dad20a1b47d897987eb66511dae3b0a467", "bytes": 203059200},
+  "dtshd": {"file": "bond-dtshdma.m2ts", "sha256": "501d78c2ba7caec269e2d1981f1bab3138202dcb90b63e84614ee0408ffeaf27", "bytes": 10485760},
+  "pcm16": {"file": "pcm16.wav", "sha256": "fc52e1ccf7f37fec64d57f4160c8a0993e28f1a429870ebce6d4d4ce1d19453d", "bytes": 12288068},
+  "pcm24": {"file": "pcm24.wav", "sha256": "ba5191d1879b1b3b023477ab97bbbb7d382d86746041f84913bec63bec0fa193", "bytes": 13824068},
+  "pcm32": {"file": "pcm32.wav", "sha256": "0d98cfc6a1b42681e7a5f0471f61027ce54d23e87377a4b2685ccf293e96ae36", "bytes": 98304068},
+  "float": {"file": "float.wav", "sha256": "dd9c9fdfaeaeb61ecafad1c02399f1951a08199ee7b0461b3091fafb21f38bf6", "bytes": 24576068},
+  "pcm32-load": {"file": "pcm32-load.wav", "sha256": "a44fe7daf100bbd8b564b4e43dc918ba26ac067b85478c47636502fa46a090e0", "bytes": 368640068}
+}

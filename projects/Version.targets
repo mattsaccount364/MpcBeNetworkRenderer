@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <AdditionalIncludeDirectories>$(IntDir)generated;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <ResourceCompile>
+      <AdditionalIncludeDirectories>$(IntDir)generated;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <Target Name="MpcnaBuildIdentity" BeforeTargets="PrepareForBuild">
+    <Exec WorkingDirectory="$(MSBuildThisFileDirectory).." Command="py -3 -m mpcna.metadata --output &quot;$(IntDir)generated\build_identity.h&quot;" />
+  </Target>
+</Project>

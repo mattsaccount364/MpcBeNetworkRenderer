@@ -1,0 +1,22 @@
+[Unit]
+Description=MPC-BE network HDMI audio output
+After=network-online.target sound.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=matthew
+SupplementaryGroups=audio
+ExecStart=/home/matthew/.local/share/mpc-network-audio/current/mpc-network-audio
+Restart=on-failure
+RestartSec=2
+Nice=-5
+LimitNICE=-5
+LimitRTPRIO=40
+LimitMEMLOCK=1G
+AmbientCapabilities=CAP_NET_BIND_SERVICE
+CapabilityBoundingSet=CAP_NET_BIND_SERVICE
+TimeoutStopSec=5
+
+[Install]
+WantedBy=multi-user.target

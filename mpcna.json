@@ -1,0 +1,14 @@
+{
+  "pi_host": "192.168.1.42",
+  "pi_user": "matthew",
+  "identity": "~/.ssh/id_rsa",
+  "pi_home": "/home/matthew",
+  "audio_port": 48200,
+  "http_port": 80,
+  "hdmi_dtshd_capable": true,
+  "denon_host": "192.168.1.9",
+  "denon_port": 8080,
+  "denon_subwoofers": 2,
+  "configuration": "Release",
+  "clang_format": ""
+}
